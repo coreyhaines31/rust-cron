@@ -1,0 +1,23 @@
+[package]
+name = "cron"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Parses cron expressions, lists their next and previous run times, and describes them in English"
+license = "MIT"
+repository = "https://github.com/coreyhaines31/rust-cron"
+readme = "README.md"
+keywords = ["cron", "schedule", "crontab"]
+categories = ["date-and-time", "parser-implementations", "command-line-utilities"]
+publish = false
+
+[lib]
+name = "cron"
+path = "src/lib.rs"
+
+[[bin]]
+name = "cron"
+path = "src/bin/cron/main.rs"
+doc = false
+
+[dependencies]
